@@ -60,7 +60,7 @@ My 2027 is all about execution and turning preparation into proof: shipping real
 
 ### Share the link to your Gemini chat where you planned your 2027
 ```text
-https://share.gemini.google/7fwgoY2RpRBW
+https://share.gemini.google/4ILsXL0csHKY
 ```
 
 ### Google Document Link
