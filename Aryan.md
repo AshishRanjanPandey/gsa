@@ -60,7 +60,7 @@ In 2027, my focus is on helping you turn bold ideas into finished work with stea
 
 ### Share the link to your Gemini chat where you planned your 2027
 ```text
-https://share.gemini.google/4ILsXL0csHKY
+https://share.gemini.google/qKzL7dn7eJj6
 ```
 
 ### Google Document Link
